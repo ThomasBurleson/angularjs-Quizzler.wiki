@@ -13,7 +13,7 @@
 | ngl-hide | `"", true, 1`  |
 
 
-|  HTML Markup API |  Allowed values (raw, expressions) |
+|  HTML Markup API |  Extended/Condensed Markup) |
 | ------ | ------ |
 | ngl-layout | `<direction>` `<align>` `<fill>` `<wrap>`  |
 | ngl-flex | `grow` `shrink` `basis`  |
