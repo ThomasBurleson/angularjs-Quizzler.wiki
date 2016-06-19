@@ -12,4 +12,8 @@
 | ngl-show | `"", true, 1`  |
 | ngl-hide | `"", true, 1`  |
 
-> Note the `ngl-` namespace prefixes
+
+|  HTML Markup API |  Allowed values (raw, expressions) |
+| ------ | ------ |
+| ngl-layout | `<direction>` `<align>` `<fill>` `<wrap>`  |
+| ngl-flex | `grow` `shrink` `basis`  |
