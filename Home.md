@@ -1,5 +1,3 @@
-Welcome to the angularjs-Quizzler wiki!
-
 
 |  HTML Markup API |  Allowed values (raw, expressions) |
 | ------ | ------ |
@@ -13,3 +11,5 @@ Welcome to the angularjs-Quizzler wiki!
 | ngl-offset | `px, %, em`  |
 | ngl-show | `"", true, 1`  |
 | ngl-hide | `"", true, 1`  |
+
+> Note the `ngl-` namespace prefixes
